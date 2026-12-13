@@ -17,7 +17,7 @@
       "required": true
     },
     "SWML_PROXY_URL_BASE": {
-      "description": "Public URL base for SWML callbacks (e.g., 'https://techtarot.signalwire.me')",
+      "description": "Public URL base for SWML callbacks (e.g., 'https://techtarot.signalwire.io')",
       "required": false
     },
     "SWML_BASIC_AUTH_USER": {
