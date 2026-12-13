@@ -2,7 +2,7 @@
 
 A mystical tarot reading application featuring Sigmond, an AI-powered tarot reader that provides three-card readings (Past, Present, Future) using a tech-themed tarot deck.
 
-**Live demo:** https://techtarot.signalwire.me/
+**Live demo:** https://techtarot.signalwire.io/
 
 ## Overview
 
@@ -105,8 +105,8 @@ techtarot/
 
 This repo deploys via the [signalwire-demos dokku-deploy-system](https://github.com/signalwire-demos/dokku-deploy-system) reusable workflows:
 
-- Push to `main` → production at `https://techtarot.signalwire.me`
-- Pull requests → preview apps at `https://techtarot-pr-<n>.signalwire.me`
+- Push to `main` → production at `https://techtarot.signalwire.io`
+- Pull requests → preview apps at `https://techtarot-pr-<n>.signalwire.io`
 
 App-specific configuration (the `SIGNALWIRE_*` variables above) lives in the repo's GitHub Environment variables; infrastructure secrets are provided at the org level. See the deploy-system docs for details.
 
