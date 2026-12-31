@@ -37,7 +37,8 @@ scale:
 # Custom Domains
 # ─────────────────────────────────────────────────────────────────────────────
 # Additional domains for this app (requires DNS configuration)
-custom_domains: []
+custom_domains:
+  - techtarot.signalwire.me
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Environment-Specific Overrides
